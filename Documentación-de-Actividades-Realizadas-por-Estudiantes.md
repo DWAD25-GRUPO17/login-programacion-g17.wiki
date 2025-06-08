@@ -21,21 +21,17 @@
 
 ## Actividades Realizadas por Cada Estudiante
 
-### María Agustina Alonzo
+### María Agustina Alonzo -  Sofía Desiree Martinez
 *Completar actividades realizadas*
 
-### Sofía Desiree Martinez
-*Completar actividades realizadas*
 
-### Nadia Gimena Molina
+### Aguirre Griselda Leonor - Nadia Gimena Molina
 - Identificación de las entidades principales del sistema.
 - Definición de los atributos de cada entidad.
 - Establecimiento de relaciones entre entidades y diagramado del DER.
 - Normalización de las tablas hasta la Tercera Forma Normal (3FN).
 - Elaboración del Modelo Relacional y asignación de claves primarias y foráneas.
-- Apoyo y análisis en la creación de los scrip ejecutables.
-
-### Aguirre Griselda Leonor
+- Apoyo y análisis en la creación de los script ejecutables. 
 - Apoyo en el análisis de requerimientos para la definición de entidades y atributos.
 - Creación del script ejecutable para la creación de la base de datos en MySQL.
 - Desarrollo del script ejecutable CRUD para la tabla Usuario.
