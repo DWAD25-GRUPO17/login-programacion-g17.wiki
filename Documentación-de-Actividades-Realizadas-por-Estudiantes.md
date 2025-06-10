@@ -22,7 +22,13 @@
 ## Actividades Realizadas por Cada Estudiante
 
 ### María Agustina Alonzo -  Sofía Desiree Martinez
-*Completar actividades realizadas*
+
+- El diagrama de clases se realizo utilizando la herramienta sugerida draw.io.
+- Elaboracion de estructura de clases Clase base: Usuario,Clases hijas: Admin, Dueño, UsuarioFinal.
+- Organización del proyecto: proyecto_login main: Inicio del programa,auth: Registro y login de usuarios,clases: Definición de clases de  usuarios,menu: Menús personalizados por rol
+- Validaciones Incluidas Usuario único,Contraseña segura,Confirmación de contraseña.
+- Creacion del sistema de login, hasta 3 intentos permitidos,mensajes de error informativos.
+- Menús por rol se muestran solo si el login es exitoso y opciones visibles según permisos del usuario.
 
 
 ### Aguirre Griselda Leonor - Nadia Gimena Molina
